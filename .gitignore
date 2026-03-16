@@ -29,6 +29,7 @@
 
 # Visual Studio cache directory
 .vs/
+.vsconfig
 
 # Gradle cache directory
 .gradle/
@@ -50,11 +51,15 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
-
-# Unity3D generated meta files
 *.pidb.meta
 *.pdb.meta
 *.mdb.meta
+
+# Additional editor-generated files
+*.csproj.DotSettings
+*.unitypackage.meta
+*.apk.meta
+*.aab.meta
 
 # Unity3D generated file on crash reports
 sysinfo.txt
@@ -132,3 +137,6 @@ InitTestScene*.unity.meta
 
 # Logs
 *.log
+
+# Auto-generated solution snapshots sometimes produced by Unity/IDE switching
+*.tmp.*
